@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\instances\\repairorderinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:instances\\repairorderinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\instances\\vehicleinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:instances\\vehicleinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\elements\\repairtrackhomeenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:elements\\repairtrackhomeenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\pages\\repairtrackhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:pages\\repairtrackhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\objects\\repairorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:objects\\repairorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\objects\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:objects\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\objects\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:objects\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\instances\\userinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:instances\\userinstances.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\data\\constants\\createvehicleconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:data\\constants\\createvehicleconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\data\\constants\\loginpageconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:data\\constants\\loginpageconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\data\\constants\\searchpageconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:data\\constants\\searchpageconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\setup\\appdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:setup\\appdriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\tests\\ui\\searchrepairordertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:tests\\ui\\searchrepairordertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\elements\\loginenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:elements\\loginenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\tests\\ui\\logintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:tests\\ui\\logintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\data\\searchrepairorderdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:data\\searchrepairorderdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\data\\logindata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:data\\logindata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\data\\constants\\repairtrackhomeconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:data\\constants\\repairtrackhomeconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|c:\\users\\luis.mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\pages\\searchorderpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5B85288-B8D6-44DB-9E6C-81B2F25EAAB6}|repairtrack-2025-automation.csproj|solutionrelative:pages\\searchorderpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RepairTrackHomePage.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Pages\\RepairTrackHomePage.cs",
+              "RelativeDocumentMoniker": "Pages\\RepairTrackHomePage.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Pages\\RepairTrackHomePage.cs",
+              "RelativeToolTip": "Pages\\RepairTrackHomePage.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:26:07.762Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RepairTrackHomeEnums.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Elements\\RepairTrackHomeEnums.cs",
+              "RelativeDocumentMoniker": "Elements\\RepairTrackHomeEnums.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Elements\\RepairTrackHomeEnums.cs",
+              "RelativeToolTip": "Elements\\RepairTrackHomeEnums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:26:27.485Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RepairOrderInstances.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Instances\\RepairOrderInstances.cs",
+              "RelativeDocumentMoniker": "Instances\\RepairOrderInstances.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Instances\\RepairOrderInstances.cs",
+              "RelativeToolTip": "Instances\\RepairOrderInstances.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:09:56.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RepairOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Objects\\RepairOrder.cs",
+              "RelativeDocumentMoniker": "Objects\\RepairOrder.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Objects\\RepairOrder.cs",
+              "RelativeToolTip": "Objects\\RepairOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:53:45.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VehicleInstances.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Instances\\VehicleInstances.cs",
+              "RelativeDocumentMoniker": "Instances\\VehicleInstances.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Instances\\VehicleInstances.cs",
+              "RelativeToolTip": "Instances\\VehicleInstances.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:30:09.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateVehicleConstants.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\Constants\\CreateVehicleConstants.cs",
+              "RelativeDocumentMoniker": "Data\\Constants\\CreateVehicleConstants.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\Constants\\CreateVehicleConstants.cs",
+              "RelativeToolTip": "Data\\Constants\\CreateVehicleConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:14:33.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Objects\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Objects\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Objects\\Vehicle.cs",
+              "RelativeToolTip": "Objects\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T17:13:22.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LogInTests.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Tests\\UI\\LogInTests.cs",
+              "RelativeDocumentMoniker": "Tests\\UI\\LogInTests.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Tests\\UI\\LogInTests.cs",
+              "RelativeToolTip": "Tests\\UI\\LogInTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T16:40:51.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDriver.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Setup\\AppDriver.cs",
+              "RelativeDocumentMoniker": "Setup\\AppDriver.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Setup\\AppDriver.cs",
+              "RelativeToolTip": "Setup\\AppDriver.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAswBMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T16:41:50.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Pages\\LoginPage.cs",
+              "RelativeDocumentMoniker": "Pages\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Pages\\LoginPage.cs",
+              "RelativeToolTip": "Pages\\LoginPage.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:41:19.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserInstances.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Instances\\UserInstances.cs",
+              "RelativeDocumentMoniker": "Instances\\UserInstances.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Instances\\UserInstances.cs",
+              "RelativeToolTip": "Instances\\UserInstances.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:05:29.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Objects\\User.cs",
+              "RelativeDocumentMoniker": "Objects\\User.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Objects\\User.cs",
+              "RelativeToolTip": "Objects\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:05:25.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RepairTrackHomeConstants.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\Constants\\RepairTrackHomeConstants.cs",
+              "RelativeDocumentMoniker": "Data\\Constants\\RepairTrackHomeConstants.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\Constants\\RepairTrackHomeConstants.cs",
+              "RelativeToolTip": "Data\\Constants\\RepairTrackHomeConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:01:36.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LogInPageConstants.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\Constants\\LogInPageConstants.cs",
+              "RelativeDocumentMoniker": "Data\\Constants\\LogInPageConstants.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\Constants\\LogInPageConstants.cs",
+              "RelativeToolTip": "Data\\Constants\\LogInPageConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:00:53.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SearchPageConstants.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\Constants\\SearchPageConstants.cs",
+              "RelativeDocumentMoniker": "Data\\Constants\\SearchPageConstants.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\Constants\\SearchPageConstants.cs",
+              "RelativeToolTip": "Data\\Constants\\SearchPageConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:00:52.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SearchOrderPage.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Pages\\SearchOrderPage.cs",
+              "RelativeDocumentMoniker": "Pages\\SearchOrderPage.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Pages\\SearchOrderPage.cs",
+              "RelativeToolTip": "Pages\\SearchOrderPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:42:17.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LogInEnums.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Elements\\LogInEnums.cs",
+              "RelativeDocumentMoniker": "Elements\\LogInEnums.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Elements\\LogInEnums.cs",
+              "RelativeToolTip": "Elements\\LogInEnums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T14:27:52.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LogInData.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\LogInData.cs",
+              "RelativeDocumentMoniker": "Data\\LogInData.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\LogInData.cs",
+              "RelativeToolTip": "Data\\LogInData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T21:34:49.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SearchRepairOrderData.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\SearchRepairOrderData.cs",
+              "RelativeDocumentMoniker": "Data\\SearchRepairOrderData.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Data\\SearchRepairOrderData.cs",
+              "RelativeToolTip": "Data\\SearchRepairOrderData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T21:34:40.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SearchRepairOrderTest.cs",
+              "DocumentMoniker": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Tests\\UI\\SearchRepairOrderTest.cs",
+              "RelativeDocumentMoniker": "Tests\\UI\\SearchRepairOrderTest.cs",
+              "ToolTip": "C:\\Users\\Luis.Mendez\\source\\repos\\repairtrack-2025-automation\\repairtrack-2025-automation\\Tests\\UI\\SearchRepairOrderTest.cs",
+              "RelativeToolTip": "Tests\\UI\\SearchRepairOrderTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:57:36.894Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
